@@ -18,7 +18,7 @@ const restaurantes = require(__dirname + '/routes/restaurantes');
 const contactos = require(__dirname + '/routes/contactos');
 
 // Conexión con la BD
-mongoose.connect('mongodb://127.0.0.1:27017/contactos');
+mongoose.connect(MONGODB_URI);
 
 // Servidor Express
 const app = express();
